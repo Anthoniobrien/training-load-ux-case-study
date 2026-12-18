@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+Thumbs.db
+# Raw research notes may contain personal data: never commit them
+research-raw/
